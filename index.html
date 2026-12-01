@@ -303,7 +303,7 @@
         <div class="proj-role">개인 프로젝트, BE / Infra · Python, Django, OpenAI API, Docker, AWS Lightsail, AWS S3</div>
         <div class="proj-desc"><b>DART 전자공시 AI 요약 서비스</b> — 관심 기업을 선택하면 전자공시시스템(DART)에 올라오는 공시를 수집해 LLM으로 쉽고 빠르게 요약해 제공하는 서비스 (카카오 로그인, 실서비스 배포·운영 중)</div>
         <ul class="proj-list">
-          <li>DART OpenAPI 수집 → 원문 조회 → LLM 요약 배치 파이프라인 설계 — 공시 노출 지연 24시간 → 21초로 단축</li>
+          <li>DART OpenAPI 수집 → 원문 조회 → LLM 요약 배치 파이프라인 설계 — 공시 노출 지연 24시간 → 약 1분 20초로 단축</li>
           <li>요청된 공시만 1회 요약·재사용하고 월 AI 예산 상한을 두어 LLM 비용 제어 (요약 1건당 약 $0.02)</li>
           <li>Docker Compose + Caddy(HTTPS)로 AWS Lightsail에 배포, S3 일일 백업과 모니터링 대시보드·알림 구축</li>
           <li>Claude Code 하네스(에이전트 5종·hooks) 기반 AI 네이티브 개발 — 테스트 638개 전체 PASS</li>
@@ -330,10 +330,10 @@
           <span class="proj-period">2026.05 ~ 2026.06</span>
         </div>
         <div class="proj-role">팀 프로젝트, BE / Python, Django, Django REST Framework, GPT-4o, Harness Engineering</div>
-        <div class="proj-desc"><b>Harness Engineering을 통해 개발한 AI 도서 추천 · 정보 통합 서비스</b> — LLM(GPT)이 사용자 취향(장르·분위기·난이도)을 분석해 맞춤 도서 5권을 추천하고, 온라인 서점 4곳 최저가 비교와 서울시 공공도서관 위치 조회까지 한 플랫폼에서 제공</div>
+        <div class="proj-desc"><b>Harness Engineering을 통해 개발한 AI 도서 추천 · 정보 통합 서비스</b> — LLM(GPT)이 사용자 취향(장르·분위기·난이도)을 분석해 맞춤 도서 5권을 추천하고, 네이버 API 기반 도서 최저가 조회와 온라인 서점 4곳 링크, 서울시 공공도서관 위치 조회까지 한 플랫폼에서 제공</div>
         <ul class="proj-list">
           <li>Harness Engineering 파이프라인 설계 — 오케스트레이터·AI 에이전트 3종(Architect·Developer·QA)·스킬 3종 구축</li>
-          <li>GPT-4o 연동 도서 추천 API 및 네이버 API 기반 온라인 서점 최저가 비교 기능 구현</li>
+          <li>GPT-4o 연동 도서 추천 API 및 네이버 API 기반 최저가 조회, 서점 4곳 링크 기능 구현</li>
           <li>전체 아키텍처 설계 및 문서화 (CLAUDE.md, harness.md, API 명세서)</li>
           <li>GitHub Actions CI / pre-commit 품질 게이트 구성 — 테스트 29개 전체 PASS</li>
         </ul>
@@ -498,7 +498,7 @@
         <div class="proj-role">Personal Project, BE / Infra · Python, Django, OpenAI API, Docker, AWS Lightsail, AWS S3</div>
         <div class="proj-desc"><b>AI summaries of corporate disclosures on DART</b> — Users pick companies to follow, and the service collects their filings from DART (Korea's electronic disclosure system) and summarizes them with an LLM (Kakao login, live in production)</div>
         <ul class="proj-list">
-          <li>Designed a batch pipeline (DART OpenAPI → document fetch → LLM summary), cutting disclosure delay from 24 hours to 21 seconds</li>
+          <li>Designed a batch pipeline (DART OpenAPI → document fetch → LLM summary), cutting disclosure delay from 24 hours to about 1 minute 20 seconds</li>
           <li>Controlled LLM cost by summarizing only requested filings once and enforcing a monthly AI budget (~$0.02 per summary)</li>
           <li>Deployed on AWS Lightsail with Docker Compose + Caddy (HTTPS), with daily S3 backups and a monitoring dashboard with alerts</li>
           <li>AI-native development with a Claude Code harness (5 agents, hooks) — all 638 tests passing</li>
@@ -525,10 +525,10 @@
           <span class="proj-period">2026.05 ~ 2026.06</span>
         </div>
         <div class="proj-role">Team Project, BE · Python, Django, Django REST Framework, GPT-4o, Harness Engineering</div>
-        <div class="proj-desc"><b>AI book recommendation &amp; info platform built via Harness Engineering</b> — GPT analyzes users' tastes (genre, mood, difficulty) to recommend 5 books, alongside price comparison across 4 online bookstores and Seoul public library search</div>
+        <div class="proj-desc"><b>AI book recommendation &amp; info platform built via Harness Engineering</b> — GPT analyzes users' tastes (genre, mood, difficulty) to recommend 5 books, alongside Naver API-based lowest-price lookup, links to 4 online bookstores, and Seoul public library search</div>
         <ul class="proj-list">
           <li>Designed a harness with an orchestrator, 3 AI agents (Architect, Developer, QA), and 3 skills</li>
-          <li>Built a GPT-4o book recommendation API and Naver API-based bookstore price comparison</li>
+          <li>Built a GPT-4o book recommendation API and Naver API-based lowest-price lookup</li>
           <li>Led overall architecture design and documentation (CLAUDE.md, harness.md, API spec)</li>
           <li>Set up GitHub Actions CI and pre-commit quality gates — all 29 tests passing</li>
         </ul>
